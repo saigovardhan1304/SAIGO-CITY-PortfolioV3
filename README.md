@@ -2,6 +2,11 @@
 
 An interactive engineering portfolio for Saigovardhan Sasanapuri. Six districts connect a miniature floating city to eight project case studies, experience, education, credentials and contact details. The desktop, touch and keyboard routes share the same content.
 
+<img width="3128" height="1518" alt="image" src="https://github.com/user-attachments/assets/afe3c663-07d3-42e6-9942-092f39113589" />
+<img width="3124" height="1590" alt="image" src="https://github.com/user-attachments/assets/704c7246-672d-4e11-b65e-16029fae9957" />
+
+
+
 ## How to run?
 
 Install Node.js **22.12 or newer** with npm. Extract the ZIP and open the **Saigo-City** folder that contains `package.json`. In PowerShell or Git Bash, run:
@@ -22,6 +27,13 @@ Open the local URL printed by Vite, usually **http://localhost:5173**. Keep the 
 - **City guide** opens Pixel. Try “What did he build during his internships?”, “Show projects using Python”, or “Explain TrafficAI”. Each match links to local evidence. Navigation happens when the visitor selects the link.
 - **Terminal** opens from the top bar, mobile menu or backtick key. Try `help`, `projects --category ai`, `goto cloud`, `inspect clarity-coach`, `theme night` and `sound on`. Up and Down browse the current terminal session. Tab completes an unambiguous command. Escape dismisses a panel.
 - **Settings** controls quality, lighting, animation, volume and audio. Audio starts muted on each visit. Browser preferences retain the visual settings. Reduced-motion preferences disable automatic camera interpolation and ambient animation.
+<img width="3170" height="1634" alt="image" src="https://github.com/user-attachments/assets/57dc6e37-d9fa-4615-a3e4-bc4476f3fdc7" />
+<img width="3186" height="1266" alt="image" src="https://github.com/user-attachments/assets/160b9e0a-b1af-4e30-b69a-506ce0e58bf2" />
+<img width="3104" height="1568" alt="image" src="https://github.com/user-attachments/assets/c5a78268-0e86-48f8-bf0c-fc4d9c0f53e7" />
+<img width="1012" height="458" alt="image" src="https://github.com/user-attachments/assets/b5581762-d55c-4044-81b3-0442024bc77f" />
+
+
+
 
 ## Rendering and architecture
 
