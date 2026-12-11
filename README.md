@@ -2,7 +2,7 @@
 
 An interactive engineering portfolio for Saigovardhan Sasanapuri. Six districts connect a miniature floating city to eight project case studies, experience, education, credentials and contact details. The desktop, touch and keyboard routes share the same content.
 
-## Start on Windows
+## How to run?
 
 Install Node.js **22.12 or newer** with npm. Extract the ZIP and open the **Saigo-City** folder that contains `package.json`. In PowerShell or Git Bash, run:
 
